@@ -1,0 +1,17 @@
+__pycache__/
+*.tmp
+data/
+.venv/
+tenants/*/private/
+tenants/*/drafts/
+tenants/*/state/
+tenants/*/calls/
+cloud/apps-script/.clasp.json
+
+# lead lists, batch candidates and job-E answers hold printed addresses; the repo is public (2026-11-26)
+out/batch/
+out/grok/
+out/job-e/
+
+# local archive of finished jobs and scraped leftovers (holds printed addresses; never commit)
+archive/

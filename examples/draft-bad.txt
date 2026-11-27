@@ -1,0 +1,12 @@
+Subject: Example Food Bank: volunteer rota by email
+
+Dear Ms Jansen,
+
+Your volunteer page asks people to email the coordinator to sign up for shifts. [src:https://example-foodbank.org/volunteer] I would guess someone copies those emails into a rota by hand, which is work a small automation could take off your team.
+
+I hope this finds you well. I lead AI at 180 Degrees Consulting Delft & Rotterdam, a student consultancy. [claim:ROLE] Our automations cut admin time by 40% for every client. [claim:SAVES-40]
+
+Would a free 30-minute call be useful? https://calendar.app.google/YOUR-BOOKING-PAGE
+
+Best regards,
+Manuel

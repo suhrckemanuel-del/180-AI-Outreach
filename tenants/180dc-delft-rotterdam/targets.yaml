@@ -1,0 +1,4 @@
+# Candidate organisations before research. The real list is private; this file ships empty.
+# One entry: {name, website, city, country, segment, source, status: new|researched|rejected, why}
+
+candidates: []
