@@ -439,7 +439,7 @@ def candidate_slots(today: dt.date, days: int, rules: dict) -> list[dt.datetime]
 
 
 def busy_windows(cal, start: dt.datetime, end: dt.datetime) -> list[tuple[dt.datetime, dt.datetime]]:
-    tz = dt.datetime.now().astimezone().tzinfo
+    tz = _tz()  # slot strings are wall time in the rules timezone, not the machine's
     res = cal.events().list(calendarId="primary", timeMin=start.replace(tzinfo=tz).isoformat(),
                             timeMax=end.replace(tzinfo=tz).isoformat(), singleEvents=True,
                             orderBy="startTime", maxResults=250).execute()
@@ -945,7 +945,7 @@ def invite(gm, cal, thread_id: str, when: str, minutes: int, *, dry_run=False, n
     if who not in guests:
         raise Refused("no sender in this thread to invite")
     start = dt.datetime.fromisoformat(when)
-    tz = dt.datetime.now().astimezone().tzinfo
+    tz = _tz()  # slot strings are wall time in the rules timezone, not the machine's
     start = start if start.tzinfo else start.replace(tzinfo=tz)
     end = start + dt.timedelta(minutes=minutes)
     org = ref["org"].get("name", "")
